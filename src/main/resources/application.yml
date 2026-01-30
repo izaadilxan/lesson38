@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: lesson38
+server:
+  port: 8080
+
+
+
